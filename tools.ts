@@ -14,7 +14,7 @@ import {
 import readline from "node:readline/promises";
 
 // This determines which tools require human in the loop approval to run
-const TOOLS_WITH_APPROVAL = ['GoogleDrive_MoveFile', 'GoogleDrive_RenameFile', 'GoogleDrive_ShareFile', 'GoogleDrive_UploadFile'];
+const TOOLS_WITH_APPROVAL = ['GoogleDrive_CreateFolder', 'GoogleDrive_DownloadFile', 'GoogleDrive_DownloadFileChunk', 'GoogleDrive_GetFileTreeStructure', 'GoogleDrive_MoveFile', 'GoogleDrive_RenameFile', 'GoogleDrive_SearchFiles', 'GoogleDrive_ShareFile', 'GoogleDrive_UploadFile', 'GoogleDrive_WhoAmI'];
 
 // Prompt user for yes/no confirmation
 export async function confirm(question: string, rl?: readline.Interface): Promise<boolean> {
