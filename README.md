@@ -273,6 +273,11 @@ The following tools require human confirmation before execution:
 - `GoogleDrive_ShareFile`
 - `GoogleDrive_UploadFile`
 - `GoogleDrive_WhoAmI`
+- `GoogleDrive_RemoveAllCollaborators`
+- `GoogleDrive_RemoveOtherCollaborators`
+- `GoogleDrive_RevokeFileAccess`
+- `GoogleDrive_SetGeneralAccess`
+- `GoogleDrive_UpdateFile`
 
 
 ## Getting Started
